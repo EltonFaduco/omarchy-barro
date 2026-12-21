@@ -15,7 +15,7 @@ hl.config({
   decoration = {
     rounding = 10,
     dim_inactive = true,
-    dim_strength = 0.07,
+    dim_strength = 0.04,
     -- Holofote: halo de luz só na janela activa.
     glow = {
       enabled = true,
@@ -47,7 +47,7 @@ hl.config({
 })
 
 -- Só os terminais ficam translúcidos; navegador, fotos e vídeo mantêm as cores fiéis.
-o.transparent_window({ tag = "terminal" }, "0.95 0.91")
+o.transparent_window({ tag = "terminal" }, "0.98 0.97")
 
 -- Barra, menus e avisos em vidro. ignore_alpha deixa o véu dos menus sem desfoque.
 hl.layer_rule({ match = { namespace = "omarchy-bar" }, blur = true, ignore_alpha = 0.5 })
