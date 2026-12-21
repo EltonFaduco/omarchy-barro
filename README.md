@@ -106,4 +106,4 @@ extras/remover.sh             # undo
 
 ## Licença · License
 
-Código e paletas: MIT. Imagens: ver [LICENSE](LICENSE). Code and palettes: MIT. Images: see [LICENSE](LICENSE).
+[MIT](LICENSE): podes usar, alterar e partilhar tudo, imagens incluídas. You can use, change and share everything, images included.
