@@ -15,7 +15,15 @@ hl.config({
   decoration = {
     rounding = 10,
     dim_inactive = true,
-    dim_strength = 0.03,
+    dim_strength = 0.07,
+    -- Holofote: halo de luz só na janela activa.
+    glow = {
+      enabled = true,
+      range = 14,
+      render_power = 3,
+      color = "rgba(c2602a59)",
+      color_inactive = "rgba(00000000)",
+    },
     -- Vidro fosco leve: o desfoque do papel de parede é calculado uma vez e reaproveitado.
     blur = {
       enabled = true,
@@ -63,8 +71,12 @@ hl.animation({ leaf = "windowsOut", enabled = true, speed = 4, bezier = "barroSa
 hl.animation({ leaf = "windowsMove", enabled = true, speed = 6, spring = "barroMola" })
 hl.animation({ leaf = "fadeIn", enabled = true, speed = 4, bezier = "barroAssentar" })
 hl.animation({ leaf = "fadeOut", enabled = true, speed = 3.5, bezier = "barroSair" })
-hl.animation({ leaf = "fadeDim", enabled = true, speed = 5, bezier = "barroAssentar" })
 hl.animation({ leaf = "border", enabled = true, speed = 6, bezier = "barroAssentar" })
 
 -- Espaços de trabalho deslizam inteiros, como no Mac.
 hl.animation({ leaf = "workspaces", enabled = true, speed = 6, spring = "barroDeslize", style = "slide" })
+
+-- A luz passa de uma janela para a outra ao mudar o foco.
+for _, leaf in ipairs({ "fadeGlow", "fadeDim", "fadeShadow" }) do
+  hl.animation({ leaf = leaf, enabled = true, speed = 4.5, bezier = "barroAssentar" })
+end

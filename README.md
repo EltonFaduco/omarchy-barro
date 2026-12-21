@@ -19,6 +19,12 @@ omarchy theme set "Barro Noite"
 
 Sem `--horas`, o fundo só muda quando tu o mudares.
 
+## Extras (opcional)
+
+`extras/instalar.sh` junta relógio ao ecrã de bloqueio, notificações a deslizar, fundido lento entre fundos e saudação no terminal. `extras/remover.sh` desfaz.
+
+Para o bloqueio, as notificações e o fundo são criadas cópias tuas das peças do Omarchy, que deixam de receber actualizações até as removeres. Depois de instalar, testa com `omarchy-shell lock preview`.
+
 ## Fundo conforme a hora
 
 | Horas | Fundo |
