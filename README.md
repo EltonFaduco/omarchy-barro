@@ -2,38 +2,48 @@
 
 # Barro
 
+[Português](#português) · [English](#english)
+
 **Um tema cinematográfico para [Omarchy](https://omarchy.org): preto quente, cal e terracota, numa casa que vai sendo pintada ao longo do dia.**
 
 ![Barro Noite com dois terminais em vidro fosco](docs/vitrine/noite-2-terminais.jpg)
 
 </div>
 
-## A história
+## Português
 
-> Sou pintor. Agora estou a estudar programação e agentes de IA, e a aprender a construir as minhas próprias ferramentas. O Barro nasceu do encontro das duas coisas: de manhã prepara-se a parede, à tarde pinta-se, à noite arrumam-se as latas. O meu ecrã acompanha o mesmo dia.
+### A história
+
+> Sou pintor profissional há mais de seis anos, moçambicano a viver na África do Sul, e construo sistemas de inteligência artificial. As duas coisas vêm do mesmo sítio: gosto de trabalho bem preparado, feito por camadas e que dura.
+>
+> O Barro nasceu das aplicações que construo para pintores: o **Coatwise**, de cotações, nascido da minha experiência em obra, e o **Rolobook** (*Roll it. Book it. Get paid.*), para medir, dar o preço e enviar a cotação antes de sair da obra. Este tema leva esse mundo para o ecrã: de manhã prepara-se a parede, à tarde pinta-se, à noite arrumam-se as latas.
 
 ![Manhã, tarde e noite](docs/fundos.jpg)
 
-## Dois temas
+### Dois temas
 
 | Barro Noite | Barro Cal |
 | :---: | :---: |
-| ![Fundo da noite](docs/vitrine/noite-1-fundo.jpg) | ![Fundo da manhã](docs/vitrine/cal-1-fundo.jpg) |
-| ![Menu no escuro](docs/vitrine/noite-3-menu.jpg) | ![Menu no claro](docs/vitrine/cal-3-menu.jpg) |
-| ![Aviso no escuro](docs/vitrine/noite-4-aviso.jpg) | ![Aviso no claro](docs/vitrine/cal-4-aviso.jpg) |
-| ![Bloqueio no escuro](docs/vitrine/noite-5-bloqueio.jpg) | ![Bloqueio no claro](docs/vitrine/cal-5-bloqueio.jpg) |
+| ![Fundo](docs/vitrine/noite-1-fundo.jpg) | ![Fundo](docs/vitrine/cal-1-fundo.jpg) |
+| ![Menu](docs/vitrine/noite-3-menu.jpg) | ![Menu](docs/vitrine/cal-3-menu.jpg) |
+| ![Aplicativos](docs/vitrine/noite-7-aplicativos.jpg) | ![Aplicativos](docs/vitrine/cal-7-aplicativos.jpg) |
+| ![Calendário](docs/vitrine/noite-6-calendario.jpg) | ![Calendário](docs/vitrine/cal-6-calendario.jpg) |
+| ![Aviso](docs/vitrine/noite-4-aviso.jpg) | ![Aviso](docs/vitrine/cal-4-aviso.jpg) |
+| ![Bloqueio](docs/vitrine/noite-5-bloqueio.jpg) | ![Bloqueio](docs/vitrine/cal-5-bloqueio.jpg) |
 
 ![Barro Cal com dois terminais](docs/vitrine/cal-2-terminais.jpg)
 
-## O que traz
+### O que traz
 
 - **Fundos em 4K** que acompanham a manhã, a tarde e a noite.
-- **Vidro fosco** na barra, nos menus, nos avisos e nos terminais, calculado sobre o papel de parede para pesar pouco.
+- **Vidro fosco** na barra, nos menus, nos avisos e nos terminais, pensado para pesar pouco.
 - **Holofote**: um halo suave mostra a janela activa.
 - **Movimento com molas** ao abrir, fechar e reorganizar janelas.
 - **Extras opcionais**: relógio no bloqueio, avisos a deslizar, fundido lento entre fundos e saudação no terminal.
 
-## Instalar
+As capturas mostram a barra e o calendário do autor, com plugins que não vêm no tema.
+
+### Instalar
 
 ```bash
 git clone https://github.com/EltonFaduco/omarchy-barro.git
@@ -42,17 +52,9 @@ cd omarchy-barro
 omarchy theme set "Barro Noite"
 ```
 
-Sem `--horas`, o fundo só muda quando tu o mudares. Uma versão anterior do tema é guardada, nunca apagada.
+Sem `--horas`, o fundo só muda quando tu o mudares. Uma versão anterior do tema é guardada, nunca apagada. Com `--horas`: manhã das 06:00 às 11:59, tarde das 12:00 às 17:59, noite das 18:00 às 05:59. Para desligar: `./uninstall.sh`.
 
-| Horas | Fundo |
-| --- | --- |
-| 06:00 às 11:59 | manhã |
-| 12:00 às 17:59 | tarde |
-| 18:00 às 05:59 | noite |
-
-Para desligar a troca pela hora: `./uninstall.sh`.
-
-## Extras
+### Extras
 
 ```bash
 extras/instalar.sh            # todos
@@ -64,10 +66,44 @@ extras/remover.sh             # desfaz
 
 ## English
 
-Barro is a warm cinematic Omarchy theme, dark and light, with 4K wallpapers that follow the time of day, frosted glass, spring animations and a soft glow on the focused window. It was made by a painter who is learning programming and AI agents.
+### The story
 
-Install with `./install.sh --horas`, then `omarchy theme set "Barro Noite"`. Optional extras (lock screen clock, sliding notifications, slow wallpaper fade, terminal greeting) are in `extras/`; the first three clone Omarchy shell plugins, which then stop receiving upstream updates until removed with `extras/remover.sh`.
+> I have been a professional painter for more than six years, a Mozambican living in South Africa, and I build AI systems. Both come from the same place: I like work that is well prepared, built in layers, and made to last.
+>
+> Barro grew out of the apps I build for painters: **Coatwise**, a quoting tool born from my experience on site, and **Rolobook** (*Roll it. Book it. Get paid.*), to measure, price and send the quote before leaving the job. This theme brings that world to the screen: in the morning the wall is prepared, in the afternoon it is painted, at night the tins are put away.
 
-## Licença
+### What you get
 
-Código e paletas: MIT. Imagens: ver [LICENSE](LICENSE).
+- **Two themes**: Barro Noite (dark) and Barro Cal (light).
+- **4K wallpapers** that follow morning, afternoon and night.
+- **Frosted glass** on the bar, menus, notifications and terminals, designed to stay light.
+- **Spotlight**: a soft glow marks the focused window.
+- **Spring animations** when windows open, close and rearrange.
+- **Optional extras**: a clock on the lock screen, sliding notifications, a slow wallpaper fade and a terminal greeting (in Portuguese).
+
+The screenshots show the author's bar and calendar, with plugins that are not part of the theme.
+
+### Install
+
+```bash
+git clone https://github.com/EltonFaduco/omarchy-barro.git
+cd omarchy-barro
+./install.sh --horas
+omarchy theme set "Barro Noite"
+```
+
+Without `--horas` the wallpaper only changes when you change it. A previous version of the theme is kept, never deleted. To stop the time-of-day switching: `./uninstall.sh`.
+
+### Extras
+
+```bash
+extras/instalar.sh            # all
+extras/instalar.sh terminal   # just one: terminal, bloqueio (lock), avisos (notifications) or fundo (wallpaper)
+extras/remover.sh             # undo
+```
+
+**Before you install:** the lock screen, notifications and wallpaper extras turn Omarchy shell plugins into your own copies. They stop receiving upstream updates, including security fixes, until you remove them. Test the lock screen with `omarchy-shell lock preview` before relying on it.
+
+## Licença · License
+
+Código e paletas: MIT. Imagens: ver [LICENSE](LICENSE). Code and palettes: MIT. Images: see [LICENSE](LICENSE).

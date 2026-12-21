@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 # Tira as capturas para a vitrine, num espaço de trabalho vazio. Não mexas no rato nem no teclado (cerca de 1 minuto).
 set -euo pipefail
+so=${1:-}
 aqui="$(cd "$(dirname "$0")" && pwd)"
 saida="$HOME/Pictures/barro-vitrine"; mkdir -p "$saida"
 estado="$HOME/.local/state/omarchy/current"
@@ -13,13 +14,15 @@ fechar() { for p in "${pids[@]}"; do kill "$p" 2>/dev/null || true; done; pids=(
 repor() {
   fechar
   omarchy-shell lock hidePreview >/dev/null 2>&1 || true
+  omarchy-shell crmne.omacal close >/dev/null 2>&1 || true
   omarchy menu close >/dev/null 2>&1 || true
   omarchy theme set "$tema_antes" >/dev/null 2>&1 || true
   hyprctl dispatch "hl.dsp.focus({ workspace = \"$espaco_antes\" })" >/dev/null || true
 }
 trap repor EXIT
 
-foto() { sleep "${2:-2}"; grim -o "$ecra" "$saida/$1.png"; echo "captura: $1"; }
+# Com um argumento (ex.: calendario) só grava as capturas com esse nome.
+foto() { [[ -n $so && $1 != *"$so" ]] && return 0; sleep "${2:-2}"; grim -o "$ecra" "$saida/$1.png"; echo "captura: $1"; }
 read -r lw lh mx my < <(hyprctl monitors -j | jq -r '.[] | select(.focused) | "\(.width/.scale|floor) \(.height/.scale|floor) \(.x) \(.y)"')
 
 lua() { hyprctl dispatch "$1" >/dev/null; }
@@ -47,6 +50,13 @@ for tema in noite cal; do
   omarchy menu summon >/dev/null; foto "$tema-3-menu"; omarchy menu close >/dev/null
   omarchy notification send "Barro" "A tua casa está a ser pintada." >/dev/null; foto "$tema-4-aviso" 1.5
   fechar; sleep 6
+  if omarchy-shell shell toggle crmne.omacal >/dev/null 2>&1; then
+    sleep 2
+    hyprctl layers | grep -q omarchy-keyboard-panel || echo "AVISO: o calendário não abriu ($tema)" >&2
+    foto "$tema-6-calendario" 1
+    omarchy-shell shell toggle crmne.omacal >/dev/null; sleep 1
+  fi
+  omarchy-shell omarchy.dock apps >/dev/null 2>&1 && { foto "$tema-7-aplicativos" 2.5; omarchy-shell omarchy.dock apps >/dev/null; sleep 1; }
   omarchy-shell lock preview >/dev/null; foto "$tema-5-bloqueio" 3; omarchy-shell lock hidePreview >/dev/null
   sleep 1
 done
