@@ -1,0 +1,9 @@
+[Unit]
+Description=Fundo do tema Barro conforme a hora
+After=graphical-session.target
+PartOf=graphical-session.target
+
+[Service]
+Type=oneshot
+Environment=PATH=%h/.local/bin:/usr/share/omarchy/bin:/usr/local/bin:/usr/bin
+ExecStart=%h/.local/bin/barro-hora

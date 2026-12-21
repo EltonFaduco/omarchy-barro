@@ -1,0 +1,20 @@
+#!/usr/bin/env bash
+# Põe o fundo do tema Barro que corresponde à hora: manhã (6h), tarde (12h), noite (18h).
+# Só muda quando o período ou o tema mudam, por isso respeita uma escolha feita à mão.
+set -euo pipefail
+estado="$HOME/.local/state/omarchy/current"
+marca="$HOME/.local/state/barro-hora"
+tema=$(cat "$estado/theme.name" 2>/dev/null || true)
+[[ $tema == barro-* ]] || exit 0
+
+hora=$((10#${BARRO_HORA:-$(date +%H)}))
+if (( hora >= 6 && hora < 12 )); then periodo=manha
+elif (( hora >= 12 && hora < 18 )); then periodo=tarde
+else periodo=noite
+fi
+
+[[ $(cat "$marca" 2>/dev/null || true) == "$tema:$periodo" ]] && exit 0
+imagem=$(find -L "$estado/theme/backgrounds" -maxdepth 1 -name "*-$periodo.jpg" | head -n 1)
+[[ -n $imagem ]] || exit 0
+omarchy theme bg set "$imagem"
+printf '%s\n' "$tema:$periodo" > "$marca"

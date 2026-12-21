@@ -1,0 +1,10 @@
+[Unit]
+Description=Verifica a cada 15 minutos o fundo do tema Barro
+
+[Timer]
+OnStartupSec=30s
+OnCalendar=*:0/15
+Persistent=true
+
+[Install]
+WantedBy=timers.target
