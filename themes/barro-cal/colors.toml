@@ -2,7 +2,7 @@ mode = "light"
 
 accent = "#a8481b"
 selection = "#ecd2bc"
-muted = "#a79b89"
+muted = "#7f7261"
 
 background = "#f4ece0"
 dark_background = "#ebe1d2"
