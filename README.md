@@ -4,7 +4,7 @@
 
 [Português](#português) · [English](#english)
 
-**Um tema cinematográfico para [Omarchy](https://omarchy.org): preto quente, cal e terracota, numa casa que vai sendo pintada ao longo do dia.**
+**Um tema para [Omarchy](https://omarchy.org): preto quente, cal e terracota, numa casa que vai sendo pintada ao longo do dia.**
 
 ![Barro Noite com dois terminais em vidro fosco](docs/vitrine/noite-2-terminais.jpg)
 

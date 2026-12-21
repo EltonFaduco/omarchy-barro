@@ -57,7 +57,7 @@ hl.layer_rule({
   ignore_alpha = 0.72,
 })
 
--- Movimento de cinema com molas, como nos sistemas da Apple: rigidez dá velocidade, amortecimento trava o salto.
+-- Movimento com molas, como nos sistemas da Apple: rigidez dá velocidade, amortecimento trava o salto.
 -- A velocidade é em décimos de segundo.
 hl.curve("barroMola", { type = "spring", mass = 1, stiffness = 140, damping = 18 })
 hl.curve("barroDeslize", { type = "spring", mass = 1, stiffness = 110, damping = 20 })
