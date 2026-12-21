@@ -64,6 +64,23 @@ extras/remover.sh             # desfaz
 
 **Antes de instalares:** o bloqueio, os avisos e o fundo passam a ser cópias tuas de peças do Omarchy. Deixam de receber actualizações, incluindo correcções de segurança, até as removeres. Testa o bloqueio com `omarchy-shell lock preview` antes de o usares.
 
+### Actualizar
+
+Dentro da pasta `omarchy-barro`:
+
+```bash
+git pull
+./install.sh --horas          # sem --horas se não usas a troca por horas
+omarchy theme set "Barro Noite"   # ou "Barro Cal"
+```
+
+A versão anterior fica guardada em `~/.config/omarchy/themes-antigos/`. Se instalaste extras, actualiza-os também, tirando e voltando a pôr:
+
+```bash
+extras/remover.sh
+extras/instalar.sh            # ou só os que usas
+```
+
 ### Desinstalar
 
 Dentro da pasta `omarchy-barro`:
@@ -113,6 +130,23 @@ extras/remover.sh             # undo
 ```
 
 **Before you install:** the lock screen, notifications and wallpaper extras turn Omarchy shell plugins into your own copies. They stop receiving upstream updates, including security fixes, until you remove them. Test the lock screen with `omarchy-shell lock preview` before relying on it.
+
+### Update
+
+Inside the `omarchy-barro` folder:
+
+```bash
+git pull
+./install.sh --horas          # leave out --horas if you don't use time-of-day switching
+omarchy theme set "Barro Noite"   # or "Barro Cal"
+```
+
+The previous version is kept in `~/.config/omarchy/themes-antigos/`. If you installed extras, update them too by removing and installing again:
+
+```bash
+extras/remover.sh
+extras/instalar.sh            # or just the ones you use
+```
 
 ### Uninstall
 
