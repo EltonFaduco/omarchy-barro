@@ -1,13 +1,13 @@
 mode = "light"
 
-accent = "#a8481b"
-selection = "#ecd2bc"
+accent = "#a4431a"
+selection = "#efd3bb"
 muted = "#7f7261"
 
-background = "#f4ece0"
-dark_background = "#ebe1d2"
-darker_background = "#ddd4c7"
-lighter_background = "#fbf6ee"
+background = "#f6efe4"
+dark_background = "#ede3d4"
+darker_background = "#e0d5c5"
+lighter_background = "#fcf8f1"
 
 foreground = "#15100c"
 dark_foreground = "#6a5e52"
