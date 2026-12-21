@@ -52,7 +52,7 @@ cd omarchy-barro
 omarchy theme set "Barro Noite"
 ```
 
-Sem `--horas`, o fundo só muda quando tu o mudares. Uma versão anterior do tema é guardada, nunca apagada. Com `--horas`: manhã das 06:00 às 11:59, tarde das 12:00 às 17:59, noite das 18:00 às 05:59. Para desligar: `./uninstall.sh`.
+Sem `--horas`, o fundo só muda quando tu o mudares. Uma versão anterior do tema é guardada, nunca apagada. Com `--horas`: manhã das 06:00 às 11:59, tarde das 12:00 às 17:59, noite das 18:00 às 05:59. Para desligar só a troca por horas: `./uninstall.sh --horas`.
 
 ### Extras
 
@@ -63,6 +63,16 @@ extras/remover.sh             # desfaz
 ```
 
 **Antes de instalares:** o bloqueio, os avisos e o fundo passam a ser cópias tuas de peças do Omarchy. Deixam de receber actualizações, incluindo correcções de segurança, até as removeres. Testa o bloqueio com `omarchy-shell lock preview` antes de o usares.
+
+### Desinstalar
+
+Dentro da pasta `omarchy-barro`:
+
+```bash
+./uninstall.sh
+```
+
+Desliga a troca por horas, retira os extras, muda para o tema Tokyo Night se estiveres a usar o Barro e tira o Barro da lista de temas. Nada dos temas é apagado: fica uma cópia em `~/.config/omarchy/themes-antigos/`.
 
 ## English
 
@@ -92,7 +102,7 @@ cd omarchy-barro
 omarchy theme set "Barro Noite"
 ```
 
-Without `--horas` the wallpaper only changes when you change it. A previous version of the theme is kept, never deleted. To stop the time-of-day switching: `./uninstall.sh`.
+Without `--horas` the wallpaper only changes when you change it. A previous version of the theme is kept, never deleted. To stop only the time-of-day switching: `./uninstall.sh --horas`.
 
 ### Extras
 
@@ -103,6 +113,16 @@ extras/remover.sh             # undo
 ```
 
 **Before you install:** the lock screen, notifications and wallpaper extras turn Omarchy shell plugins into your own copies. They stop receiving upstream updates, including security fixes, until you remove them. Test the lock screen with `omarchy-shell lock preview` before relying on it.
+
+### Uninstall
+
+Inside the `omarchy-barro` folder:
+
+```bash
+./uninstall.sh
+```
+
+It stops the time-of-day switching, removes the extras, switches to Tokyo Night if Barro is active and takes Barro out of the theme list. The themes are not deleted: a copy is kept in `~/.config/omarchy/themes-antigos/`.
 
 ## Licença · License
 
